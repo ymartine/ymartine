@@ -4,7 +4,7 @@ Software engineering student at **École 42 Paris** — a project-based
 program with no lectures, built entirely on systems
 programming and peer to peer learning.
 
-Currently looking for a **6-month internship in Prague**, available
+Currently looking for a **4 to 6 month internship**, available
 **immediately**, flexible on the exact start date.
 
 ## Stack
